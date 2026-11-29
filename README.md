@@ -6,7 +6,10 @@ Our project is about predicting hotel booking cancellations using Data Science a
 
 We used Python in PyCharm for data cleaning, exploratory data analysis, feature engineering, model training, and evaluation. We also developed a Streamlit application where users can enter hotel booking details and see the predicted cancellation status and cancellation probability.
 
-**http://localhost:8501**
+
+**Live Streamlit Application:**
+
+hotel-booking-prediction-qfffeygjdqmpysk4sr64z3
 
 
 
@@ -26,7 +29,7 @@ We focused on a classification task:
 
 | Team Member | Responsibilities |
 |---|---|
-| [Member 1] | [Actual project responsibilities] |
+| [Hajer Ali] | [Actual project responsibilities] |
 | [Member 2] | [Actual project responsibilities] |
 | [Member 3] | [Actual project responsibilities] |
 
@@ -239,8 +242,8 @@ The application is designed to be simple and easy to use.
 **Deployment Platform:** Streamlit Community Cloud.
 
 **Live Streamlit Application:**
+hotel-booking-prediction-qfffeygjdqmpysk4sr64z3
 
-http://localhost:8501
 ## 13. AI Tools Used
 
 We used ChatGPT to support Python coding, code organization, debugging, machine learning implementation, and Streamlit development.
