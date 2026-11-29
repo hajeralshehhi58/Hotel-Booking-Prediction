@@ -29,7 +29,7 @@ We focused on a classification task:
 
 | Team Member | Responsibilities |
 |---|---|
-| [Hajer Ali] | [Actual project responsibilities] |
+| [Hajer Ali] | [I worked on data cleaning and preparation, machine learning model development, and model evaluation. I also created and organized the GitHub repository, managed the project files, and developed, tested, and deployed the Streamlit application.] |
 | [Member 2] | [Actual project responsibilities] |
 | [Member 3] | [Actual project responsibilities] |
 
