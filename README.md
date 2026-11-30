@@ -31,7 +31,7 @@ We focused on a classification task:
 |---|---|
 | [Hajer Ali] | [I worked on data cleaning and preparation, machine learning model development, and model evaluation. I also created and organized the GitHub repository, managed the project files, and developed, tested, and deployed the Streamlit application.] |
 | [Hend Al Shehhi] | [I worked on the project introduction, business problem, project objectives, dataset description, literature research, and report documentation.] |
-| [Member 3] | [Actual project responsibilities] |
+| [Mahra Alhebsi] | [I worked on exploratory data analysis (EDA), data visualizations, interpretation of cancellation patterns, business recommendations, limitations, and future improvements.] |
 
 ## 4. Dataset Information
 
