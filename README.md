@@ -9,8 +9,8 @@ We used Python in PyCharm for data cleaning, exploratory data analysis, feature 
 
 **Live Streamlit Application:**
 
-hotel-booking-prediction-qfffeygjdqmpysk4sr64z3
 
+(https://hotel-booking-prediction-qfffeygjdqmpysk4sr64z3.streamlit.app)
 
 
 ## 2. Business Problem
@@ -242,7 +242,7 @@ The application is designed to be simple and easy to use.
 **Deployment Platform:** Streamlit Community Cloud.
 
 **Live Streamlit Application:**
-hotel-booking-prediction-qfffeygjdqmpysk4sr64z3
+(https://hotel-booking-prediction-qfffeygjdqmpysk4sr64z3.streamlit.app)
 
 ## 13. AI Tools Used
 
